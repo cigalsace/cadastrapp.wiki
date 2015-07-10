@@ -1,1 +1,4 @@
-Welcome to the cadastrapp wiki!
+Ce document décrit les fonctions accessibles à un administrateur.
+
+# Installation
+# Configuration
