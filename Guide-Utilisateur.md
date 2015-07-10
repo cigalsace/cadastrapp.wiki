@@ -9,7 +9,7 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 # Affichage des données cadastrales et/ou foncières
 ## Info-bulle
 ## Fiche de données cadastrales
-## Fiche de données fonçières
+## Fiche de données foncières
 
 # Faire une recherche
 ## Recherche de parcelle
