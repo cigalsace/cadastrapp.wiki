@@ -4,8 +4,22 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 
 # Afficher / Masquer l'outil
 
-# Se déplacer
+# Se déplacer / Zoom
+
+# Affichage des données cadastrales et/ou foncières
+## Info-bulle
+## Fiche de données cadastrales
+## Fiche de données fonçières
 
 # Faire une recherche
+## Recherche de parcelle
+## Recherche de propriétaire
 
 # Editer un document
+## Bordereau parcellaire
+## Relevé de propriété
+## Fiche d'information d'unité foncière
+## Liste des propriétaires
+## Plan de situation
+
+# Import/Export
