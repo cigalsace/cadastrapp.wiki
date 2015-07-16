@@ -15,7 +15,7 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 ## Recherche de parcelle
 ## Recherche de propriétaire
 
-# Editer un document
+# Éditer un document
 ## Bordereau parcellaire
 ## Relevé de propriété
 ## Fiche d'information d'unité foncière
