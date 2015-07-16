@@ -3,7 +3,7 @@
 * [Guide Utilisateur][usermanual]
     * [Se connecter][login]
 
-[home]: https://github.com/GFI-informatique/cadastreapp/wiki/Home
-[adminmanual]: https://github.com/GFI-informatique/cadastreapp/wiki/Guide-Administrateur
-[usermanual]: https://github.com/GFI-informatique/cadastreapp/wiki/Guide-Utilisateur
-[login]: https://github.com/GFI-informatique/cadastreapp/wiki/Se-connecter
+[home]: https://github.com/GFI-informatique/cadastrapp/wiki/Home
+[adminmanual]: https://github.com/GFI-Informatique/cadastrapp/wiki/Guide-Administrateur
+[usermanual]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur
+[login]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-connecter
