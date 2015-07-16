@@ -1,7 +1,7 @@
 Ce document décrit les fonctions accessibles à un utilisateur.
 
 ## Table des matières
-* Se connecter
+* [Se connecter][login]
 * Afficher / Masquer l'outil
 * Se déplacer / Zoom
 * Affichage des données cadastrales et/ou foncières
@@ -19,6 +19,6 @@ Ce document décrit les fonctions accessibles à un utilisateur.
     * Plan de situation
 * Import/Export
 
-[next][login]
+[Page suivante : <i>Se connecter</i>][login] 
 
 [login]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-connecter
