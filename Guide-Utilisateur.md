@@ -1,25 +1,25 @@
 Ce document décrit les fonctions accessibles à un utilisateur.
 
-# Se connecter
+## Se connecter
 
-# Afficher / Masquer l'outil
+## Afficher / Masquer l'outil
 
-# Se déplacer / Zoom
+## Se déplacer / Zoom
 
-# Affichage des données cadastrales et/ou foncières
-## Info-bulle
-## Fiche de données cadastrales
-## Fiche de données foncières
+## Affichage des données cadastrales et/ou foncières
+### Info-bulle
+### Fiche de données cadastrales
+### Fiche de données foncières
 
-# Faire une recherche
-## Recherche de parcelle
-## Recherche de propriétaire
+## Faire une recherche
+### Recherche de parcelle
+### Recherche de propriétaire
 
-# Éditer un document
-## Bordereau parcellaire
-## Relevé de propriété
-## Fiche d'information d'unité foncière
-## Liste des propriétaires
-## Plan de situation
+## Éditer un document
+### Bordereau parcellaire
+### Relevé de propriété
+### Fiche d'information d'unité foncière
+### Liste des propriétaires
+### Plan de situation
 
-# Import/Export
+## Import/Export
