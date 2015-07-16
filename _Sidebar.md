@@ -1,3 +1,5 @@
+* Home
+* Guide administrateur
 * Guide utilisateur
     * [Se connecter][login]
     * 
