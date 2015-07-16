@@ -12,6 +12,6 @@
 [install]: https://github.com/GFI-Informatique/cadastrapp/wiki/Guide-Administrateur#installation
 [config]: https://github.com/GFI-Informatique/cadastrapp/wiki/Guide-Administrateur#configuration
 [usermanual]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur
-[login]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur#se-connecter
+[login]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-connecter
 [displaytool]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur#afficher--masquer-loutil
 [goto]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur#se-déplacer--zoom
