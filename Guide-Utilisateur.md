@@ -19,6 +19,6 @@ Ce document décrit les fonctions accessibles à un utilisateur.
     * Plan de situation
 * Import/Export
 
-[next][next]
+[next][login]
 
-[next]: https://
+[login]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-connecter
