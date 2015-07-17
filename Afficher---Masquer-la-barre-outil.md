@@ -11,3 +11,7 @@ A partir du menu "Outil", choisissez de "Gérer les outils".
 Désélectionnez l'outil "Cadastrapp".
 Cliquez sur le bouton "aucun outil".
 L'icône de l'outil disparaît dans la barre de menu.
+
+[Page suivante : <i>Se déplacer / Zoom</i>][goto]
+
+[goto]: https://github.com/GFI-informatique/cadastrapp/wiki/Guide-Utilisateur#se-déplacer--zoom
