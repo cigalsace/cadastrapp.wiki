@@ -3,7 +3,7 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 ## Table des matières
 * [Se connecter][login]
 * [Afficher / Masquer l'outil][displaytool]
-* Se déplacer / Zoom
+* [Se déplacer / Zoom][goto]
 * Affichage des données cadastrales et/ou foncières
     * Info-bulle
     * Fiche de données cadastrales
@@ -23,3 +23,4 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 
 [login]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-connecter
 [displaytool]: https://github.com/GFI-Informatique/cadastrapp/wiki/Afficher---Masquer-la-barre-outil
+[goto]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-déplacer---Zoom
