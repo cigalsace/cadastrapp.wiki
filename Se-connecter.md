@@ -8,7 +8,7 @@ Vous êtes maintenant connecté.
 
 > **Note:**
 
-> - vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographies et des limitations sur certaines données en base. Ces limitations sont liés à votre profil. Pour tout changement contacter votre administrateur.
+> - vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographiques et des limitations sur certaines données en base. Ces limitations sont liées à votre profil. Pour tout changement, contacter votre administrateur.
 
 ## Se déconnecter
 Pour sortir de l'application, cliquez sur "déconnexion" en haut à droite du header de geOrchestra.
