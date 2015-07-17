@@ -2,9 +2,9 @@
 A partir du menu "Outil", choisissez de "Gérer les outils".
 Sélectionnez l'outil "Cadastrapp".
 Cliquez sur le bouton "1 outil".
-L'icône de l'outil apparaît dans la barre de menu.
+L'icône de l'outil  ![](https://github.com/GFI-Informatique/addons/blob/dev/cadastrapp/img/icon.png) apparaît dans la barre de menu.
 
-Cliquez sur cet icône, la barre outil de Cadastrapp apparait.
+Cliquez sur cet icône, la barre outil de Cadastrapp apparaît.
 
 ## Masquer l'outil
 A partir du menu "Outil", choisissez de "Gérer les outils".
