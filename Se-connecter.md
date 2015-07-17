@@ -13,3 +13,7 @@ Vous êtes maintenant connecté.
 ## Se déconnecter
 Pour sortir de l'application, cliquez sur "déconnexion" en haut à droite du header de geOrchestra.
 Votre déconnexion est confirmée par le message "Déconnexion réussie".
+
+[Page suivante : <i>Afficher / Masquer la barre outil</i>][displaytool] 
+
+[displaytool]: https://github.com/GFI-informatique/cadastrapp/wiki/Afficher--Masquer-la-barre-outil
