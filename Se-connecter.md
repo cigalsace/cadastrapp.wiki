@@ -16,4 +16,4 @@ Votre déconnexion est confirmée par le message "Déconnexion réussie".
 
 [Page suivante : <i>Afficher / Masquer la barre outil</i>][displaytool] 
 
-[displaytool]: https://github.com/GFI-Informatique/cadastrapp/wiki/Afficher---Masquer-l%27outil
+[displaytool]: https://github.com/GFI-Informatique/cadastrapp/wiki/Afficher---Masquer-la-barre-outil
