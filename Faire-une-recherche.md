@@ -1,0 +1,43 @@
+## La Recherche de parcelle
+La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle", dans la barre d'outils. La fenêtre « Recherche des parcelles » s’ouvre.
+
+La recherche de parcelles peut se faire :
+-	par référence cadastrale
+-	par adresse cadastrale
+-	par identifiant cadastral
+
+### Recherche par référence cadastrale
+
+Cliquer sur l’onglet « référence cadastrale »
+Entrer le nom de la commune ou son code INSEE. 
+Sélectionner sous le champ « section » la section désirée, ainsi que sous le champ « parcelle » la parcelle désirée.
+
+Lorsque ces champs sont remplis, une seconde parcelle (dans la même commune) peut être recherchée  en cliquant sous la ligne « section « parcelle », cela de la même manière, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
+
+Pour cet onglet il est possible également d’effectuer la recherche de parcelles à partir d’un fichier Excell au format .csv .
+
+
+
+### Recherche par adresse cadastrale
+
+Cliquer sur l’onglet « référence cadastrale »
+Entrer le nom de la commune ou son code INSEE. 
+Entrer le numéro, le complément (bis, ter,…), le nom de la rue, et éventuellement le champ « lieu dit »
+
+### Recherche par identifiant cadastral
+
+L’identifiant cadastral se compose de 19 caractères alphanumériques 
+Cliquer sur l’onglet « identifiant cadastral »
+
+
+
+Pour les trois onglets notez que:
+Le bouton « rechercher » reste gris tant que les champs obligatoires ne sont pas renseignés.
+
+Cliquer sur « rechercher » pour lancer la recherche. Une fenêtre de résultat de sélection de parcelles s’ouvre alors.
+Cliquer sur « annuler » pour annuler la recherche,  et fermer la fenêtre
+
+
+ 
+## La recherche de propriétaires
+
