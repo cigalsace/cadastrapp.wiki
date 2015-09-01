@@ -1,0 +1,8 @@
+Comme la fiche de données cadastrale, la fiche de données foncières s'obtient:
+
+*     Par utilisation des outils de selection (point, ligne, polygone)
+*     En effectuant une recherche de parcelle par l'outil de recherche de parcelle
+*     Par la fonction "Recherches avancées"
+
+Elle comprend trois parties relatives à l'unité foncière, aux propriétaires, aux parcelles
+
