@@ -7,9 +7,12 @@ Les documents éditables sont:
 *     Plan de situation
 
 ## Le bordereau parcellaire
-Cliquer sur "fonctions avancées" dans la barre d'outil
+Ce document est éditable à partir:
+* De l'item "fonctions avancées" dans la barre d'outil, 
+* A partir d'une fiche cadastrale 
 
 ## Le relevé de propriété
+
 
 ## La Fiche d'information d'unité foncière
 
