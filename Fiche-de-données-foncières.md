@@ -1,3 +1,5 @@
+Vérifier que la case "foncier" est cochée
+
 Comme la fiche de données cadastrale, la fiche de données foncières s'obtient:
 
 *     Par utilisation des outils de selection (point, ligne, polygone)
