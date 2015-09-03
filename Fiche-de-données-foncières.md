@@ -6,3 +6,8 @@ Comme la fiche de données cadastrale, la fiche de données foncières s'obtient
 
 Elle comprend trois parties relatives à l'unité foncière, aux propriétaires, aux parcelles
 
+
+[Page suivante : <i>Faire une recherche</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Faire-une-recherche#Faire-une-recherche
+
