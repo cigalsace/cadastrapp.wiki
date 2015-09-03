@@ -23,3 +23,9 @@ A partir de la barre d’outils, l’action d’appuyer sur le bouton « Polygon
 L’ensemble des parcelles traversées ou contenues par le polygone sont sélectionnées et colorées en bleu et une fenêtre de résultat de sélection de parcelle s’ouvre.
 
 Selon que les cases "Cadastre" et/ou "Foncier" sont cochée, les fiches d’informations cadastrales et/ou foncières de chacune des parcelles sélectionnées s’ouvrent.
+
+
+[Page suivante : <i>Affichage des données cadastrales et/ou foncières</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res#Affichage-des-données-cadastrales-et-ou-foncières
+
