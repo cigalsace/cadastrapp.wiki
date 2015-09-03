@@ -13,3 +13,9 @@ l’infobulle affiche :
 * les données foncières si la case "foncier" est cochée
 * les données cadastrales et foncières si les cases "cadastre" et "foncier" sont cochées
 
+
+[Page suivante : <i>Fiche de données cadastrales</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-données-cadastrales
+
+
