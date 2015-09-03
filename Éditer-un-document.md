@@ -21,3 +21,8 @@ La liste des propriétaires est disponible pour les utilisateurs de niveau 2
 Cliquer sur "fonctions avancées" dans la barre d'outil
 
 ## Le plan de situation
+
+
+[Page suivante : <i>Import Export</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Import-Export#Import-Export
