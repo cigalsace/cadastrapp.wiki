@@ -14,3 +14,9 @@ Les informations affichées dépendent du niveau d'habilitation de l'utilisateur
 
 > **Note:**
 > Par défaut l'add-on est en mode "Affichage des données cadastrales"
+
+
+[Page suivante : <i>Fiche de données foncières</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Fiche-de-donn%C3%A9es-fonci%C3%A8res#Fiche-de-données-foncières
+
