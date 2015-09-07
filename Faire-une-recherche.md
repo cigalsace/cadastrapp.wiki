@@ -46,8 +46,10 @@ Cliquer sur « annuler » pour annuler la recherche,  et fermer la fenêtre
  
 ## La recherche de propriétaires
 
+La recherche de propriétaires n'est accessibles qu'aux utilisateurs de niveau 1 et 2
 
-[Page suivante : <i>Éditer un document</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/%C3%89diter-un-document#Éditer-un-document
+[Page suivante : <i>La recherche de propriétaires</i>][goto]
+
+[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 
