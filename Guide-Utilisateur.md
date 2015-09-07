@@ -12,6 +12,10 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 * [Faire une recherche][search]
     * Recherche de parcelle
     * Recherche de propriétaire
+* [La recherche de propriétaires][owner]
+    * Recherche par nom d'usage ou de naissance
+    * Recherche par compte propriétaire
+    * La recherche de lots de propriétés
 * [Éditer un document][edit]
     * Bordereau parcellaire
     * Relevé de propriété
@@ -30,5 +34,6 @@ Ce document décrit les fonctions accessibles à un utilisateur.
 [fic]: https://github.com/GFI-Informatique/cadastrapp/wiki/Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-donn%C3%A9es-cadastrales
 [fif]: https://github.com/GFI-Informatique/cadastrapp/wiki/Fiche-de-donn%C3%A9es-fonci%C3%A8res#Fiche-de-donn%C3%A9es-fonci%C3%A8res
 [search]: https://github.com/GFI-Informatique/cadastrapp/wiki/Faire-une-recherche#Faire-une-recherche
+[owner]: https://github.com/GFI-Informatique/cadastrapp/wiki/La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 [edit]: https://github.com/GFI-Informatique/cadastrapp/wiki/%C3%89diter-un-document#%C3%89diter-un-document
 [importexport]: https://github.com/GFI-Informatique/cadastrapp/wiki/Import-Export
