@@ -34,3 +34,8 @@ La mise en place du filtre géographique est disponible ici
 
 https://github.com/GFI-Informatique/cadastrapp/blob/master/script/commun/user/README.md
 
+## Purge
+
+Les fichiers générés par l'application sont déposé dans le répertoire 'tempFolder' paramétré dans le fichier cadastrapp.properties.
+Ces fichiers sont supprimés à chaque redémarrage de le JVM. 
+Ces fichiers peuvent aussi être purgé à la main, ou par un script que vous pouvez créer.
