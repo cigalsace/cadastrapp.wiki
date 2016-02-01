@@ -20,8 +20,8 @@ Les champs non obligatoires peuvent tout de même être complétés des informat
 
 Le type de transmission des documents et la demande réalisée sont "au guichet" par défaut. Il convient de les modifier par un clic sur la case correspondante.
 
-Informations : 
-* Une fois la saisie débutée, la modification d'un champ obligatoire efface entièrement les informations saisies.
+**Informations : 
+Une fois la saisie commencée, la modification d'un champ obligatoire entraine la perte de toutes les informations enregistrées.**
 
 ## Objet de la demande
 L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type d'objet de la demande, il est obligatoire de renseigner des informations obligatoires pour fournir une réponse au demandeur. 
@@ -44,6 +44,8 @@ L'objet de la demande peut comporter plusieurs demande d'informations foncières
      * Enregistrer la section de la parcelle
      * Enregistrer le numéro de la parcelle 
      * Enregistrer le nom d'un copropriétaire
+
+Plusieurs demandes d'informations foncières peuvent être soumises en appuyant sur le bouton "+". Le bouton "-" permet de supprimer une demande renseignées.
 
 #### Règles de limitation du nombre de demande
 Le nombre de demande d'informations foncières est limité en fonction du type de demandeur : 
