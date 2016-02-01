@@ -30,4 +30,4 @@
 [owner]: https://github.com/GFI-Informatique/cadastrapp/wiki/La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 [edit]: https://github.com/GFI-Informatique/cadastrapp/wiki/%C3%89diter-un-document#%C3%89diter-un-document
 [importexport]: https://github.com/GFI-Informatique/cadastrapp/wiki/Import-Export
-[landedRequest]: https://github.com/GFI-Informatique/cadastrapp/wiki/Demande-d%27-informations-fonci%C3%A8res
+[landedRequest]: https://github.com/GFI-Informatique/cadastrapp/wiki/Demande-d%27informations-fonci%C3%A8res
