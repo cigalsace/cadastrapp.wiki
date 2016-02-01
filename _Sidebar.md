@@ -12,7 +12,7 @@
     * [La recherche de propriétaires][owner]
     * [Éditer un document][edit]
     * [Import/Export][importexport]
-    * [Demande d'informations foncière][landedRequest]
+    * [Demande d'informations fonci&eacutere][landedRequest]
 
 [home]: https://github.com/GFI-informatique/cadastrapp/wiki/Home
 [adminmanual]: https://github.com/GFI-Informatique/cadastrapp/wiki/Guide-Administrateur
@@ -30,4 +30,4 @@
 [owner]: https://github.com/GFI-Informatique/cadastrapp/wiki/La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 [edit]: https://github.com/GFI-Informatique/cadastrapp/wiki/%C3%89diter-un-document#%C3%89diter-un-document
 [importexport]: https://github.com/GFI-Informatique/cadastrapp/wiki/Import-Export
-[landedRequest]: https://github.com/GFI-Informatique/cadastrapp/wiki/Demande-d-informations
+[landedRequest]: https://github.com/GFI-Informatique/cadastrapp/wiki/Demande-d-informations-foncire
