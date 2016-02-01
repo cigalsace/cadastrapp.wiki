@@ -23,6 +23,7 @@ Ce document décrit les fonctions accessibles à un utilisateur.
     * Liste des propriétaires
     * Plan de situation
 * [Import/Export][importexport]
+* [Demande d'informations foncières][landedRequest]
 
 [Page suivante : <i>Se connecter</i>][login] 
 
