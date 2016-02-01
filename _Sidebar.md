@@ -12,6 +12,7 @@
     * [La recherche de propriétaires][owner]
     * [Éditer un document][edit]
     * [Import/Export][importexport]
+    * [Demande d'informations] / [request]
 
 [home]: https://github.com/GFI-informatique/cadastrapp/wiki/Home
 [adminmanual]: https://github.com/GFI-Informatique/cadastrapp/wiki/Guide-Administrateur
