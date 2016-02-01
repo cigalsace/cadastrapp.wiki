@@ -53,6 +53,7 @@ Le nombre de demande d'informations foncières est limité en fonction du type d
   * 10 demandes / mois maximum
   * 5 demandes / semaine
   * 5 demandes / objet maximum
+
 * Autres demandeurs : 
   * 10 demandes / objet maximum 
 
