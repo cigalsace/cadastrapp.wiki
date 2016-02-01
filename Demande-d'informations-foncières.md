@@ -16,8 +16,7 @@ Si le type de demandeur est "_Administration_", "_Particulier détenteur des dro
 
 Si le type de demandeur est "_Particulier tiers_", veuillez obligatoirement renseigner les champs suivants :
 * CNI
-
-Les champs obligatoires non saisis apparaissent en rouge et les champs non obligatoires peuvent tout de même être complétés des informations fournies par le demandeur.
+Les champs non obligatoires peuvent tout de même être complétés des informations fournies par le demandeur.
 
 Le type de transmission des documents et la demande réalisée sont "au guichet" par défaut. Il convient de les modifier par un clic sur la case correspondante.
 
