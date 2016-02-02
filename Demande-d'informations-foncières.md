@@ -24,7 +24,7 @@ Le type de transmission des documents et la demande réalisée sont "au guichet"
 Une fois la saisie commencée, la modification d'un champ obligatoire entraine la perte de toutes les informations enregistrées.**
 
 ## Objet de la demande
-L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type d'objet de la demande, il est obligatoire de renseigner des informations obligatoires pour fournir une réponse au demandeur. 
+L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir une réponse au demandeur. 
 
   * Champs obligatoires pour une demande sur un compte communal : 
      * Enregistrer l'identifiant du compte communal 
