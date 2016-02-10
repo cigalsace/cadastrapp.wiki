@@ -9,19 +9,18 @@ La demande d'informations foncières est accessible aux demandeurs suivants :
 -	Particulier agissant en qualité de mandataire
 -	Particulier tiers
 
-En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur.
+En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Si ces informations ne sont pas renseignées, la zone de saisie apparaitra en rouge.
+
+
+ Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur.
 
 Si le type de demandeur est "_Administration_", "_Particulier détenteur des droits_" ou "_Particulier agissant en qualité de mandataire_", veuillez obligatoirement renseigner les champs suivants : 
 * Nom
 
 Si le type de demandeur est "_Particulier tiers_", veuillez obligatoirement renseigner les champs suivants :
 * CNI
-Les champs non obligatoires peuvent tout de même être complétés des informations fournies par le demandeur.
 
-Le type de transmission des documents et la demande réalisée sont "au guichet" par défaut. Il convient de les modifier par un clic sur la case correspondante.
-
-**Informations : 
-Une fois la saisie commencée, la modification d'un champ obligatoire entraine la perte de toutes les informations enregistrées.**
+Le type de transmission des documents et la demande réalisée sont par défaut "au guichet" . Il convient de les modifier par un clic sur la case correspondante du type de demande réalisée ou de transmission souhaité.
 
 ## Objet de la demande
 L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir une réponse au demandeur. 
@@ -56,6 +55,7 @@ Le nombre de demande d'informations foncières est limité en fonction du type d
 
 * Autres demandeurs : 
   * 10 demandes / objet maximum 
+Un message informera l'utilisateur si le nombre de demande autorisé est déjà atteint.
 
 ## Annulation de la demande
 Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" en bas de la fenêtre de demande d'informations foncières.
@@ -65,5 +65,11 @@ Une fois les informations saisies, appuyer sur "Imprimer la demande" pour géné
 Un document sauvegardé peut être généralement retrouvé dans le répertoire de téléchargement de l'ordinateur, couramment accessible de cette manière : 
 * Cliquer sur Poste de travail  et cliquer sur "Téléchargement" dans la partie gauche de la nouvelle fenêtre.
 
+## Génération de document
+une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents", grisé avant la demande d'impression. Sans les droits suffisants, ce bouton n'existera pas pour un utilisateur ne disposant pas des droits suffisants.
+
+Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher le document à obtenir pour chaque objet.
+
 **Informations : 
-Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.**
+ * Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.
+ * La modification d'un champ obligatoire entraine la perte des demandes saisies.**
