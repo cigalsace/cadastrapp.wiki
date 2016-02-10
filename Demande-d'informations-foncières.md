@@ -82,6 +82,7 @@ Un document sauvegardé peut être généralement retrouvé dans le répertoire 
 une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/generateDocument.png), grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
 
 Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet de demande.
+
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
 
 **Informations : 
