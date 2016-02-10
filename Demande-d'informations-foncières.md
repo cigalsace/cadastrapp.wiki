@@ -1,6 +1,9 @@
 # Demande d'informations foncières
 La demande d'informations foncières s'effectue en appuyant sur le bouton "Demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre.
-Pour imprimer un formulaire de demande, il est nécessaire de bien renseigner les informations sur le demandeur et l'objet de la demande.
+
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/newRequestInformation.png)
+
+Pour imprimer un formulaire de demande, il est nécessaire de saisir les informations sur le demandeur et sur l'objet de la demande au sein de cette fenêtre.
 
 ## Identification du demandeur
 La demande d'informations foncières est accessible aux demandeurs suivants :
