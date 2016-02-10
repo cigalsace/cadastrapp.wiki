@@ -44,7 +44,7 @@ L'objet de la demande peut comporter plusieurs demande d'informations foncières
      * Enregistrer le numéro de la parcelle 
      * Enregistrer le nom d'un copropriétaire
 
-Plusieurs demandes d'informations foncières peuvent être soumises en appuyant sur le bouton "+". Le bouton "-" permet de supprimer une demande renseignées.
+Plusieurs demandes d'informations foncières peuvent être soumises en appuyant sur le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/addBtn.png). Le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/deleteBtn.png) permet de supprimer un objet renseigné.
 
 #### Règles de limitation du nombre de demande
 Le nombre de demande d'informations foncières est limité en fonction du type de demandeur : 
