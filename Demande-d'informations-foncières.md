@@ -74,17 +74,19 @@ Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" !
 ## Impression de la demande
 Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
 
+**Informations importantes : Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.**
 
 Un document sauvegardé peut être généralement retrouvé dans le répertoire de téléchargement de l'ordinateur, couramment accessible de cette manière : 
 * Cliquer sur Poste de travail  et cliquer sur "Téléchargement" dans la partie gauche de la nouvelle fenêtre.
 
 ## Génération de document
-une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/generateDocument.png), grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
+une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents"  ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/generateDocument.png).
+Ce bouton est grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
 
-Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet de demande.
+Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet.
 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
 
-**Informations : 
- * Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.
- * La modification d'un champ obligatoire entraine la perte des demandes saisies.**
+Une barre de chargement apparaît dès la demande de génération effectué jusqu'à l'enregistrement ou l'ouverture du document PDF généré.
+
+**Informations importantes: il est nécessaire de lancer une impression de demande pour accéder à la génération de documents.**
