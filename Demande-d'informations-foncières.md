@@ -97,4 +97,4 @@ Une barre de chargement apparaît pendant la génération du document au format 
 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
 
-**Informations importantes: il est nécessaire de lancer une impression de demande pour accéder à la génération de documents.**
+**Informations importantes: il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.**
