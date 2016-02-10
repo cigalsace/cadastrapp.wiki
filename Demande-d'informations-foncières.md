@@ -33,6 +33,8 @@ Le type de transmission des documents et la demande réalisée sont par défaut 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/transmissionType.png)
 
 ## Objet de la demande
+**La saisie d'une demande d'objet n'est disponible qu'après saisie des informations obligatoires sur le demandeur.**
+
 L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir les documents adaptés. 
 
   * Champs obligatoires pour une demande sur un compte communal : 
@@ -74,6 +76,10 @@ Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" !
 ## Impression de la demande
 Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
 
+Une barre de chargement apparaît pendant la création du document à imprimer au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document PDF.
+
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
+
 **Informations importantes : Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.**
 
 Un document sauvegardé peut être généralement retrouvé dans le répertoire de téléchargement de l'ordinateur, couramment accessible de cette manière : 
@@ -87,6 +93,8 @@ Pour générer un relevé de propriété ou un bordereau parcellaire, il convien
 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
 
-Une barre de chargement apparaît dès la demande de génération effectué jusqu'à l'enregistrement ou l'ouverture du document PDF généré.
+Une barre de chargement apparaît pendant la génération du document au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document.
+
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
 
 **Informations importantes: il est nécessaire de lancer une impression de demande pour accéder à la génération de documents.**
