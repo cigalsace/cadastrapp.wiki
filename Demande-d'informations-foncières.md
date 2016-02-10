@@ -95,7 +95,7 @@ Pour générer un relevé de propriété ou un bordereau parcellaire, il convien
 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
 
-Une barre de chargement apparaît pendant la génération du document au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document.
+Une barre de chargement apparaît pendant la génération du document au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document généré.
 
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
 
