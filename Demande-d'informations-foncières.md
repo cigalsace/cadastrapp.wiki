@@ -14,8 +14,9 @@ La demande d'informations foncières est accessible aux demandeurs suivants :
 
 En fonction du type de demandeur déclaré, certaines informations sont obligatoires. Si ces informations ne sont pas renseignées, la zone de saisie apparaitra en rouge.
 
+Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur. 
 
- Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur.
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/applicantType.png)
 
 Si le type de demandeur est "_Administration_", "_Particulier détenteur des droits_" ou "_Particulier agissant en qualité de mandataire_", veuillez obligatoirement renseigner les champs suivants : 
 * Nom
@@ -23,10 +24,16 @@ Si le type de demandeur est "_Administration_", "_Particulier détenteur des dro
 Si le type de demandeur est "_Particulier tiers_", veuillez obligatoirement renseigner les champs suivants :
 * CNI
 
+Un champ obligatoire non renseigné sera signalé en rouge.
+
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/mandatoryField.png)
+
 Le type de transmission des documents et la demande réalisée sont par défaut "au guichet" . Il convient de les modifier par un clic sur la case correspondante du type de demande réalisée ou de transmission souhaité.
 
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/transmissionType.png)
+
 ## Objet de la demande
-L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir une réponse au demandeur. 
+L'objet de la demande peut comporter plusieurs demande d'informations foncières. En fonction du type de la demande, il est obligatoire de renseigner certaines informations pour fournir les documents adaptés. 
 
   * Champs obligatoires pour une demande sur un compte communal : 
      * Enregistrer l'identifiant du compte communal 
@@ -61,17 +68,21 @@ Le nombre de demande d'informations foncières est limité en fonction du type d
 Un message informera l'utilisateur si le nombre de demande autorisé est déjà atteint.
 
 ## Annulation de la demande
-Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" en bas de la fenêtre de demande d'informations foncières.
+Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/cancel.png) en bas de la fenêtre de demande d'informations foncières.
+
 
 ## Impression de la demande
-Une fois les informations saisies, appuyer sur "Imprimer la demande" pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
+Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
+
+
 Un document sauvegardé peut être généralement retrouvé dans le répertoire de téléchargement de l'ordinateur, couramment accessible de cette manière : 
 * Cliquer sur Poste de travail  et cliquer sur "Téléchargement" dans la partie gauche de la nouvelle fenêtre.
 
 ## Génération de document
-une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents", grisé avant la demande d'impression. Sans les droits suffisants, ce bouton n'existera pas pour un utilisateur ne disposant pas des droits suffisants.
+une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/generateDocument.png), grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
 
-Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher le document à obtenir pour chaque objet.
+Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet de demande.
+![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
 
 **Informations : 
  * Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.
