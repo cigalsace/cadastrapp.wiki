@@ -13,10 +13,10 @@ Cliquer sur la carte une première fois sur le bouton gauche de la souris. Cela 
 
 L’ensemble des parcelles traversées par la ligne sont sélectionnées et colorées en bleu et une fenêtre de résultat de sélection de parcelle s’ouvre.
 
-Selon que les cases "Cadastre" et/ou "Foncier" sont cochée, les fiches d’informations cadastrales et/ou foncières de chacune des parcelles sélectionnées s’ouvrent.
+Selon que les cases "Cadastre" et/ou "Foncier" sont cochées, les fiches d’informations cadastrales et/ou foncières de chacune des parcelles sélectionnées s’ouvrent.
 
 ## L’outil Polygone :
-L’outil polygone ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) permet de tracer une un polygone sur la carte. Les parcelles incluses dans ce  polygone  sont sélectionnées et colorées en bleu.
+L’outil polygone ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) permet de tracer un polygone sur la carte. Les parcelles incluses dans ce  polygone  sont sélectionnées et colorées en bleu.
 
 A partir de la barre d’outils, l’action d’appuyer sur le bouton « Polygone » dont l’icône est « polygone », puis de cliquer sur la carte une première fois sur le bouton gauche de la souris. Cela indique le point initial. Délimiter une zone sur la carte en déplaçant la souris  et appuyer sur le autant fois que désiré, jusqu'à refermer le polygone. Effectuer pour terminer un double click sur le point final (qui doit être également le point initial), ce qui permet de dessiner un polygone et de valider la sélection de   parcelles
 
