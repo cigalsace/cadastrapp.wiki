@@ -2,7 +2,7 @@ La fiche de données cadastrales regroupe plusieurs onglets:
 * Parcelle
 * Propriétaires
 * Co-propriétaire
-* Bâtiments
+* Bâtiment
 * Subdivisions fiscales
 * Historique de mutation
 
