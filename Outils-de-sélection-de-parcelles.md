@@ -18,11 +18,11 @@ Selon que les cases "Cadastre" et/ou "Foncier" sont cochées, les fiches d’inf
 ## L’outil Polygone :
 L’outil polygone ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) permet de tracer un polygone sur la carte. Les parcelles incluses dans ce  polygone  sont sélectionnées et colorées en bleu.
 
-A partir de la barre d’outils, l’action d’appuyer sur le bouton « Polygone » dont l’icône est « polygone », puis de cliquer sur la carte une première fois sur le bouton gauche de la souris. Cela indique le point initial. Délimiter une zone sur la carte en déplaçant la souris  et appuyer sur le autant fois que désiré, jusqu'à refermer le polygone. Effectuer pour terminer un double click sur le point final (qui doit être également le point initial), ce qui permet de dessiner un polygone et de valider la sélection de   parcelles
+A partir de la barre d’outils, l’action d’appuyer sur le bouton « Polygone » dont l’icône est « polygone », puis de cliquer sur la carte une première fois sur le bouton gauche de la souris. Cela indique le point initial. Délimiter une zone sur la carte en déplaçant la souris  et appuyer sur le autant fois que désiré, jusqu'à refermer le polygone. Effectuer pour terminer un double clic sur le point final (<strike>qui doit être également le point initial</strike>), ce qui permet de dessiner un polygone et de valider la sélection de parcelles.
 
 L’ensemble des parcelles traversées ou contenues par le polygone sont sélectionnées et colorées en bleu et une fenêtre de résultat de sélection de parcelle s’ouvre.
 
-Selon que les cases "Cadastre" et/ou "Foncier" sont cochée, les fiches d’informations cadastrales et/ou foncières de chacune des parcelles sélectionnées s’ouvrent.
+Selon que les cases "Cadastre" et/ou "Foncier" sont cochées, les fiches d’informations cadastrales et/ou foncières de chacune des parcelles sélectionnées s’ouvrent.
 
 
 [Page suivante : <i>Affichage des données cadastrales et/ou foncières</i>][goto]
