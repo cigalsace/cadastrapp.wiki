@@ -1,4 +1,4 @@
-La fiche de données cadastrales regroupe plusieurs onglets:
+La fiche de données cadastrales regroupe plusieurs onglets :
 * Parcelle
 * Propriétaires
 * Co-propriétaire
