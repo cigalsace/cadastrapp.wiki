@@ -1,5 +1,5 @@
 ## Se déplacer
-Il est possible de se déplacer sur la carte à partir du bouton  ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/move.png), ou par un appui prolongé sur le bouton gauche de la souris et en déplaçant celle ci sur la carte
+Il est possible de se déplacer sur la carte à partir du bouton  ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/move.png), ou par un appui prolongé sur le bouton gauche de la souris et en déplaçant celle-ci sur la carte
 
 ## Zoom
 Si une ou plusieurs parcelles sont sélectionnées, l'appui sur le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/zoom.png) de la barre d'outil permet de zoomer automatiquement sur celles-ci.
