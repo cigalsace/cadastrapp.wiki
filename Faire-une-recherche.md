@@ -1,21 +1,22 @@
-## La Recherche de parcelle
-La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils. La fenêtre « Recherche des parcelles » s’ouvre.
+## La recherche de parcelles
+La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre. La fenêtre « Recherche des parcelles » s’ouvre.
 
 La recherche de parcelles peut se faire :
--	par référence cadastrale
--	par adresse cadastrale
--	par identifiant cadastral
+-	par Référence cadastrale
+-	par Adresse cadastrale
+-	par Identifiant cadastral
+-	par Lot
 
 ### Recherche par référence cadastrale
 Par défaut la recherche de parcelle s’effectue par référence cadastrale
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
-Cliquer sur l’onglet « référence cadastrale »
+Cliquer sur l’onglet « Référence»
 Entrer le nom de la commune ou son code INSEE. 
 Sélectionner sous le champ « section » la section désirée, ainsi que sous le champ « parcelle » la parcelle désirée.
 
 Lorsque ces champs sont remplis, une seconde parcelle (dans la même commune) peut être recherchée  en cliquant sous la ligne « section « parcelle », cela de la même manière, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
 
-Pour cet onglet il est possible également d’effectuer la recherche de parcelles à partir d’un fichier Excell au format .csv .
+Pour cet onglet il est possible également d’effectuer la recherche de parcelles à partir d’un fichier Excel au format .csv .
 
 
 
