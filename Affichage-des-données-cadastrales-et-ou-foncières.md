@@ -1,7 +1,7 @@
 L’affichage des données cadastrales peut s’effectuer avec une infobulle, ou par une fiche d’information cadastrale et/ou foncière :
 
 ## L'infobulle
-L’affichage de l’infobule est déterminé par les droits utilisateurs. 
+L’affichage de l’infobulle est déterminé par les droits utilisateurs. 
 
 > **Note:**
 
@@ -9,9 +9,9 @@ L’affichage de l’infobule est déterminé par les droits utilisateurs.
 
 Positionnez la souris sur la carte et laissez la immobile sur une parcelle au moins 10 secondes
 l’infobulle affiche :
-* les données cadastrales si la case "cadastre" est cochée
-* les données foncières si la case "foncier" est cochée
-* les données cadastrales et foncières si les cases "cadastre" et "foncier" sont cochées
+* les données cadastrales (en noir) si la case "Cadastre" est cochée 
+* les données foncières (en bleu) si la case "Unit. Fonc." est cochée
+* les données cadastrales (en noir) et foncières (en bleu) si les cases "Cadastre" et "Unit. Fonc." sont cochées
 
 
 [Page suivante : <i>Fiche de données cadastrales</i>][goto]
