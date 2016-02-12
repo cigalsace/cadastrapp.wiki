@@ -4,7 +4,7 @@ La sélection de parcelles peut s'effectuer de différentes manières:
 ## L’outil point :
 A partir de la barre d’outils, l’action d’appuyer sur le bouton « Point » dont l’icône est ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/circle_red_add.png), puis de cliquer sur la carte permet de sélectionner la parcelle. Celle-ci se colore en bleu. La fenêtre « sélection de parcelle » s’ouvre.
 
-Selon que les cases "Cadastre" et/ou "Foncier" sont cochée, la fiche d’information cadastrale et/ou foncière de la parcelle sélectionnée s’ouvre.
+Selon que les cases "Cadastre" et/ou "Foncier" sont cochées, la fiche d’information cadastrale et/ou foncière de la parcelle sélectionnée s’ouvre.
 
 ## L’outil Ligne :
 L’outil ligne ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/line_red_add.png) permet de tracer une ligne sur la carte. 
