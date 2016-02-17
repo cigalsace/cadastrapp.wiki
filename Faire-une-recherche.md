@@ -12,7 +12,7 @@ Par défaut la recherche de parcelle s’effectue par référence cadastrale
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
 Cliquer sur l’onglet « Référence»
 Entrer le nom de la commune ou son code INSEE. 
-Sélectionner sous le champ « section » la section désirée, ainsi que sous le champ « parcelle » la parcelle désirée.
+Sélectionner sous le champ « Section » la section désirée, ainsi que sous le champ « Parcelle » la parcelle désirée.
 
 Lorsque ces champs sont remplis, une seconde parcelle (dans la même commune) peut être recherchée  en cliquant sous la ligne « section « parcelle », cela de la même manière, et ainsi de suite. Plusieurs parcelles peuvent donc être recherchées en une fois.
 
