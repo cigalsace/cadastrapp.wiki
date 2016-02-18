@@ -8,7 +8,7 @@ La recherche de parcelles peut se faire :
 -	par Lot
 
 ### Recherche par référence cadastrale
-Par défaut la recherche de parcelle s’effectue par référence cadastrale
+Par défaut la recherche de parcelle s’effectue par référence cadastrale (mettre à jour la capture d'écran)
 ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
 Cliquer sur l’onglet « Référence»
 Entrer le nom de la commune ou son code INSEE. 
