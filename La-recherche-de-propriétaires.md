@@ -12,7 +12,7 @@ Sélectionner l'onglet "nom d'usage ou naissance. La fenêtre suivante apparait:
 
 Entrer la ville (ou code commune), le nom et le prénom du propriétaire puis effectuer la recherche.
 
-La liste des propriétaires correspondant d'affiche alors.
+La liste des propriétaires correspondant s'affiche alors.
 
 ### Recherche par compte propriétaire
 Sélectionner l'onglet "compte propriétaire".
