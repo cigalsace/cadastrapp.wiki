@@ -31,7 +31,9 @@ Un filtre sur les droits CNIL avec deux niveaux et un filtre géographique
 ##### Niveaux de droits
 
 Anonyme : Accès aux infos publiques sur les parcelles
+
 CNIL1 : Anonyme + Visibilité des noms de propriétaires
+
 CNIL2 : CNIL1 + Visibilité des données de taxation
 
 ##### Gestion des droits géographiques
