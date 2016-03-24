@@ -28,6 +28,12 @@ Le GEOR_custom.js est détaillé dans le readme.md de l'addon.
 L'application permet de filter les profils sur deux types de filtre.
 Un filtre sur les droits CNIL avec deux niveaux et un filtre géographique
 
+##### Niveaux de droits
+
+Anonyme : Accès aux infos publiques sur les parcelles
+CNIL1 : Anonyme + Visibilité des noms de propriétaires
+CNIL2 : CNIL1 + Visibilité des données de taxation
+
 ##### Gestion des droits géographiques
 
 La mise en place du filtre géographique est disponible ici 
