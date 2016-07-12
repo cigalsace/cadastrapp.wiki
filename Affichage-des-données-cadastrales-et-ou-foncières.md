@@ -12,6 +12,8 @@ l’infobulle affiche :
 * les données cadastrales (en noir)
 * les données foncières (en bleu) si la case "Unit. Fonc." est cochée
 
+![infobulle](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/infobulle.png)
+
 [Page suivante : <i>Fiche de données cadastrales</i>][goto]
 
 [goto]: Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-données-cadastrales
