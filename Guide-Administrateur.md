@@ -4,7 +4,7 @@ Ce document décrit les fonctions accessibles à un administrateur.
 
 Ce module est composé de deux parties, un partie cliente dont le guide d'installation est disponible ici 
 
-https://github.com/georchestra/addons/blob/dev/cadastrapp/README.md
+https://github.com/georchestra/cadastrapp/blob/master/addons/cadastrapp/README.md
 
 Et une partie serveur dont le guide d'installation est diponible ici.
 
