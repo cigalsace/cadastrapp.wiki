@@ -13,6 +13,8 @@ L'affichage de la fiche de données cadastrales s'obtient depuis la fenêtre "S�
 * En effectuant une recherche de parcelle par l'outil de recherche de parcelle
 * Par la fonction "Recherches avancées"
 
+![selection_parcelle](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/selection_parcelle.png)
+
 Les informations affichées dépendent du niveau d'habilitation de l'utilisateur.
 
 > **Note:**
