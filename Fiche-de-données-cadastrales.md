@@ -6,7 +6,9 @@ La fiche de données cadastrales regroupe plusieurs onglets :
 * Subdivisions fiscales
 * Historique de mutation
 
-L'affichage de la fiche de données cadastrales s'obtient depuis la fenêtre "Sélection de parcelles", en sélectionnant une parcelle puis en cliquant sur "Fiche d'info parcelle(s)". La fenêtre "Sélection de parcelles" s'incrémente soit:
+![info_parcelle](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/fenetre_info_parcelle.png)
+
+L'affichage de la fiche de données cadastrales s'obtient depuis la fenêtre "Sélection de parcelles", en sélectionnant une parcelle puis en cliquant sur "Fiche d'info parcelle(s)". La fenêtre "Sélection de parcelles" liste les parcelles sélectionnées soit:
 * Par utilisation des outils de sélection (point, ligne, polygone), 
 * En effectuant une recherche de parcelle par l'outil de recherche de parcelle
 * Par la fonction "Recherches avancées"
