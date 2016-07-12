@@ -1,3 +1,7 @@
+## Mode anonyme
+
+Si vous n'avez pas de compte, vous pouvez uniquement consulter et faire des recherches dans les informations des parcelles/sections, l'accès aux informations nominatives des propriétaires/batiments sur votre emprise de compétence nécessite de se connecter sur l'application et d'avoir correctement rempli les conditions d'accès aux données.
+
 ## S'identifier
 A partir du bandeau d'entête de geOrchestra, s'identifier en cliquant sur "connexion".
 ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/login.PNG)
