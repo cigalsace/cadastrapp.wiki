@@ -1,6 +1,6 @@
 ## S'identifier
 A partir du bandeau d'entête de geOrchestra, s'identifier en cliquant sur "connexion".
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/login.PNG)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/login.PNG)
 
 Après avoir renseigné votre identifiant et votre mot de passe, cliquez sur le bouton "Se connecter".
 

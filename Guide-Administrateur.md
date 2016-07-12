@@ -4,16 +4,16 @@ Ce document décrit les fonctions accessibles à un administrateur.
 
 Ce module est composé de deux parties, un partie cliente dont le guide d'installation est disponible ici 
 
-https://github.com/GFI-Informatique/addons/blob/dev/cadastrapp/README.md
+https://github.com/georchestra/addons/blob/dev/cadastrapp/README.md
 
 Et une partie serveur dont le guide d'installation est diponible ici.
 
-https://github.com/GFI-Informatique/cadastrapp/blob/master/cadastrapp/README.md
+https://github.com/georchestra/cadastrapp/blob/master/cadastrapp/README.md
 
 Cette application a été développé sous la forme d'un addon + une webapp pour la version 15.06 de Georchestra.
 
 L'installation de la base de données est expliqué ici 
-https://github.com/GFI-Informatique/cadastrapp/blob/master/script/README.md
+https://github.com/georchestra/cadastrapp/blob/master/script/README.md
 
 
 ## Configuration
@@ -40,7 +40,7 @@ CNIL2 : CNIL1 + Visibilité des données de taxation
 
 La mise en place du filtre géographique est disponible ici 
 
-https://github.com/GFI-Informatique/cadastrapp/blob/master/script/commun/user/README.md
+https://github.com/georchestra/cadastrapp/blob/master/script/commun/user/README.md
 
 ## Purge
 

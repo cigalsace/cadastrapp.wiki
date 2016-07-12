@@ -1,7 +1,7 @@
 # Demande d'informations foncières
-La demande d'informations foncières s'effectue en appuyant sur le bouton "Demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre.
+La demande d'informations foncières s'effectue en appuyant sur le bouton "Demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/demande.png), dans la barre d'outils. La fenêtre "Demande Informations Foncières" s'ouvre.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/newRequestInformation.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/newRequestInformation.png)
 
 Pour imprimer un formulaire de demande, il est nécessaire de saisir les informations sur le demandeur et sur l'objet de la demande au sein de cette fenêtre.
 
@@ -16,7 +16,7 @@ En fonction du type de demandeur déclaré, certaines informations sont obligato
 
 Cliquer dans la zone "Type de demandeur" pour choisir un type de demandeur. 
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/applicantType.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/applicantType.png)
 
 Si le type de demandeur est "_Administration_", "_Particulier détenteur des droits_" ou "_Particulier agissant en qualité de mandataire_", veuillez obligatoirement renseigner les champs suivants : 
 * Nom
@@ -26,11 +26,11 @@ Si le type de demandeur est "_Particulier tiers_", veuillez obligatoirement rens
 
 Un champ obligatoire non renseigné sera signalé en rouge.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/mandatoryField.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/mandatoryField.png)
 
 Le type de transmission des documents et la demande réalisée sont par défaut "au guichet" . Il convient de les modifier par un clic sur la case correspondante du type de demande réalisée ou de transmission souhaité.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/transmissionType.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/transmissionType.png)
 
 ## Objet de la demande
 **La saisie d'une demande d'objet n'est disponible qu'après saisie des informations obligatoires sur le demandeur.**
@@ -56,7 +56,7 @@ L'objet de la demande peut comporter plusieurs demande d'informations foncières
      * Enregistrer le numéro de la parcelle 
      * Enregistrer le nom d'un copropriétaire
 
-Plusieurs demandes d'informations foncières peuvent être soumises en appuyant sur le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/addBtn.png). Le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/deleteBtn.png) permet de supprimer un objet renseigné.
+Plusieurs demandes d'informations foncières peuvent être soumises en appuyant sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/addBtn.png). Le bouton ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/deleteBtn.png) permet de supprimer un objet renseigné.
 
 **Information importante : Les champs en rouge indiquent qu'une information obligatoire n'a pas été saisie.**
 
@@ -72,15 +72,15 @@ Le nombre de demande d'informations foncières est limité en fonction du type d
 Un message informera l'utilisateur si le nombre de demande autorisé est déjà atteint.
 
 ## Annulation de la demande
-Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/cancel.png) en bas de la fenêtre de demande d'informations foncières.
+Une demande peut être annulée en appuyant sur le bouton "Annuler la demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/cancel.png) en bas de la fenêtre de demande d'informations foncières.
 
 
 ## Impression de la demande
-Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
+Une fois les informations saisies, appuyer sur "Imprimer la demande" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/printBtn.png) pour générer une demande d'information au format PDF. Le document généré peut être directement ouvert pour une impression sans sauvegarde ou sauvegardé directement.
 
 Une barre de chargement apparaît pendant la création du document à imprimer au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document PDF.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/loadBar.png)
 
 **Informations importantes : Une fois le demandeur identifié et l'objet de la demande complétée, bien cliquer sur le bouton "_Impression de la demande_" pour ne pas perdre toute la saisie réalisée.**
 
@@ -88,15 +88,15 @@ Un document sauvegardé peut être généralement retrouvé dans le répertoire 
 * Cliquer sur Poste de travail  et cliquer sur "Téléchargement" dans la partie gauche de la nouvelle fenêtre.
 
 ## Génération de document
-une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents"  ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/generateDocument.png).
+une fois la demande imprimée ou sauvegardée, l'utilisateur pourra accéder au bouton "Générer les documents"  ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/generateDocument.png).
 Ce bouton est grisé avant la demande d'impression. Sans les droits d'accès suffisants, ce bouton ne sera pas visible.
 
 Pour générer un relevé de propriété ou un bordereau parcellaire, il convient de cocher la case correspondant au document à obtenir sous chaque objet.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/checkBox.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/checkBox.png)
 
 Une barre de chargement apparaît pendant la génération du document au format PDF. Cette barre de chargement disparaît pour proposer l'enregistrement ou l'ouverture du document généré.
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/loadBar.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/loadBar.png)
 
 **Informations importantes: il est nécessaire de lancer une impression de la demande pour accéder à la génération des documents.**

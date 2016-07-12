@@ -1,5 +1,5 @@
 ## La recherche de parcelles
-La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle" ![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre. La fenêtre « Recherche des parcelles » s’ouvre.
+La recherche de parcelles s’effectue en appuyant sur le bouton "Parcelle" ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/parcelle.png), dans la barre d'outils Cadastre. La fenêtre « Recherche des parcelles » s’ouvre.
 
 La recherche de parcelles peut se faire :
 -	par Référence cadastrale
@@ -9,7 +9,7 @@ La recherche de parcelles peut se faire :
 
 ### Recherche par référence cadastrale
 Par défaut la recherche de parcelle s’effectue par référence cadastrale (mettre à jour la capture d'écran)
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_reference.png)
 Cliquer sur l’onglet « Référence»
 Entrer le nom de la commune ou son code INSEE (sur 6 chiffres). 
 Sélectionner sous le champ « Section » la section désirée, ainsi que sous le champ « Parcelle » la parcelle désirée.
@@ -22,7 +22,7 @@ Pour cet onglet il est possible également d’effectuer la recherche de parcell
 
 ### Recherche par adresse cadastrale
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_adresse.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_adresse.png)
 
 
 Cliquer sur l’onglet « Adresse cadastrale ».
@@ -31,7 +31,7 @@ Entrer le numéro, le complément (bis, ter,…), le nom de la rue, et éventuel
 
 ### Recherche par identifiant cadastral
 
-![](https://github.com/GFI-Informatique/cadastrapp/blob/master/wiki/images/recherche_parcelle_identifiant.png)
+![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/recherche_parcelle_identifiant.png)
 
 L’identifiant cadastral se compose de 19 caractères alphanumériques 
 Cliquer sur l’onglet « identifiant cadastral ». Entrer cet identifiant dans le champ correspondant.
