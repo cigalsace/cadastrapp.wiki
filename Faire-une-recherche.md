@@ -52,5 +52,5 @@ La recherche de propriétaires n'est accessibles qu'aux utilisateurs de niveau 1
 
 [Page suivante : <i>La recherche de propriétaires</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
+[goto]: La-recherche-de-propri%C3%A9taires#La-recherche-de-propriétaires
 

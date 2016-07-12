@@ -19,5 +19,5 @@ Les informations affichées dépendent du niveau d'habilitation de l'utilisateur
 
 [Page suivante : <i>Fiche de données foncières</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Fiche-de-donn%C3%A9es-fonci%C3%A8res#Fiche-de-données-foncières
+[goto]: Fiche-de-donn%C3%A9es-fonci%C3%A8res#Fiche-de-données-foncières
 

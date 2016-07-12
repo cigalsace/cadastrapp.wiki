@@ -25,4 +25,4 @@ Cliquer sur "fonctions avancées" dans la barre d'outil
 
 [Page suivante : <i>Import Export</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Import-Export#Import-Export
+[goto]: Import-Export#Import-Export

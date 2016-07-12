@@ -33,4 +33,4 @@ Lorsqu'une parcelle est sélectionnée, cette fonction permet d'afficher la list
 
 [Page suivante : <i>Éditer un document</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/%C3%89diter-un-document#Éditer-un-document
+[goto]: %C3%89diter-un-document#Éditer-un-document

@@ -14,6 +14,6 @@ l’infobulle affiche :
 
 [Page suivante : <i>Fiche de données cadastrales</i>][goto]
 
-[goto]: https://github.com/georchestra/cadastrapp/wiki/Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-données-cadastrales
+[goto]: Fiche-de-donn%C3%A9es-cadastrales#Fiche-de-données-cadastrales
 
 

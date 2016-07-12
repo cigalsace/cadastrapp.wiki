@@ -27,5 +27,5 @@ Selon que les cases "Cadastre" et/ou "Foncier" sont cochées, les fiches d’inf
 
 [Page suivante : <i>Affichage des données cadastrales et/ou foncières</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res#Affichage-des-données-cadastrales-et-ou-foncières
+[goto]: Affichage-des-donn%C3%A9es-cadastrales-et-ou-fonci%C3%A8res#Affichage-des-données-cadastrales-et-ou-foncières
 

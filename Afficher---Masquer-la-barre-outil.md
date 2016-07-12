@@ -17,4 +17,4 @@ L'icône de l'outil disparaît dans la barre de menu.
 
 [Page suivante : <i>Se déplacer / Zoom</i>][goto]
 
-[goto]: https://github.com/GFI-informatique/cadastrapp/wiki/Se-d%C3%A9placer---Zoom#se-déplacer--zoom
+[goto]: Se-d%C3%A9placer---Zoom#se-déplacer--zoom

@@ -9,5 +9,5 @@ La molette de la souris permet également de zoomer en avant ou en arrière sur 
 
 [Page suivante : <i>Outils de sélection de parcelles</i>][goto]
 
-[goto]: https://github.com/GFI-Informatique/cadastrapp/wiki/Outils-de-s%C3%A9lection-de-parcelles#Outils-de--sélection--de--parcelles
+[goto]: Outils-de-s%C3%A9lection-de-parcelles#Outils-de--sélection--de--parcelles
 
