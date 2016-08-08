@@ -1,8 +1,9 @@
 ## Activer l'outil
 
-Si l'outil n'est pas déja activé, à partir du menu "Outil", choisir de "Gérer les outils".
-Sélectionner l'outil "Cadastrapp".
-Cliquer sur le bouton "1 outil".
+Si l'outil n'est pas déjà activé : 
+* A partir du menu "**Outil**", choisir de "**Gérer les outils**".
+* Sélectionner l'outil "**Cadastrapp**".
+* Cliquer sur le bouton "1 outil".
 L'icône de l'outil  ![](https://github.com/georchestra/cadastrapp/blob/master/addons/cadastrapp/img/icon.png) apparaît dans la barre de menu.
 
 ## Afficher la barre outil
