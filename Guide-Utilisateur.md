@@ -1,6 +1,7 @@
 Ce document décrit les fonctions accessibles à un utilisateur.
 
 ## Table des matières
+* [Introduction]
 * [Se connecter][login]
 * [Afficher / Masquer l'outil][displaytool]
 * [Se déplacer / Zoom][goto]
