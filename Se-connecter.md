@@ -10,9 +10,9 @@ Après avoir renseigné votre identifiant et votre mot de passe, cliquez sur le 
 
 Vous êtes maintenant connecté.
 
-> **Note:**
+> **Note :**
 
-> <color blue>vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographiques et des limitations sur certaines données en base. Ces limitations sont liées à votre profil. Pour tout changement, contacter votre correspondant au sein de votre structure de référence (CRAIG, ATGeRi, Département du Bas Rhin, Rennes Métropole, Agglomération du Puy en Velay).</color>
+> _vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographiques et des limitations sur certaines données en base. Ces limitations sont liées à votre profil. Pour tout changement, contacter votre correspondant au sein de votre structure de référence (CRAIG, ATGeRi, Département du Bas Rhin, Rennes Métropole, Agglomération du Puy en Velay)._
 
 ## Se déconnecter
 Pour sortir de l'application, cliquez sur "déconnexion" en haut à droite du bandeau d'entête de geOrchestra.
