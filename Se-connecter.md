@@ -1,6 +1,6 @@
 ## Mode anonyme
 
-Si vous n'avez pas de compte, vous pouvez uniquement consulter et faire des recherches dans les informations des parcelles/sections, l'accès aux informations nominatives des propriétaires/batiments sur votre emprise de compétence nécessite de se connecter sur l'application et d'avoir correctement rempli les conditions d'accès aux données.
+Si vous n'avez pas de compte, vous pouvez uniquement consulter et faire des recherches dans les informations des parcelles/sections, l'accès aux informations nominatives des propriétaires/bâtiments sur votre emprise de compétence nécessite de se connecter sur l'application et d'avoir correctement rempli les conditions d'accès aux données.
 
 ## S'identifier
 A partir du bandeau d'entête de geOrchestra, s'identifier en cliquant sur "connexion".
@@ -12,7 +12,7 @@ Vous êtes maintenant connecté.
 
 > **Note:**
 
-> - vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographiques et des limitations sur certaines données en base. Ces limitations sont liées à votre profil. Pour tout changement, contacter votre administrateur.
+> - vos attributs de compte peuvent limiter l'usage de l'application. L'application gère des limitations géographiques et des limitations sur certaines données en base. Ces limitations sont liées à votre profil. Pour tout changement, contacter votre correspondant au sein de votre structure de référence (CRAIG, ATGeRi, Département du Bas Rhin, Rennes Métropole, Agglomération du Puy en Velay).
 
 ## Se déconnecter
 Pour sortir de l'application, cliquez sur "déconnexion" en haut à droite du bandeau d'entête de geOrchestra.
