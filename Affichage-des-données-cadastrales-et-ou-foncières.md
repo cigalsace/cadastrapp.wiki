@@ -5,12 +5,11 @@ L’affichage des informations nominatives dans l’infobulle est déterminé pa
 
 > **Note:**
 
-> L’utilisateur doit cocher au préalable dans la barre d’outils la case "Unit. fonc." s'il veut afficher les données des unités foncières.
+> L’utilisateur doit cocher au préalable dans la barre d’outils la case "**Unit. fonc.**" s'il veut afficher les données des unités foncières.
 
-Positionnez la souris sur la carte et laissez la immobile sur une parcelle au moins 5 secondes
-l’infobulle affiche :
+Positionner la souris sur la carte et laisser la immobile sur une parcelle au moins 5 secondes, l’infobulle affiche :
 * les données cadastrales (en noir)
-* les données foncières (en bleu) si la case "Unit. Fonc." est cochée
+* les données foncières (en bleu) si la case "**Unit. Fonc.**" est cochée
 
 ![infobulle](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/infobulle.png)
 
