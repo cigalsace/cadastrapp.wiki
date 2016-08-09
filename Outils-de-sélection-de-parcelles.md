@@ -5,7 +5,7 @@ La sélection de parcelles peut s'effectuer de différentes manières:
 A partir de la barre d’outils, l’action d’appuyer sur le bouton « Point » dont l’icône est ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/circle_red_add.png), puis de cliquer sur la carte permet de sélectionner la parcelle. Celle-ci se colore en bleu. La fenêtre « sélection de parcelle » s’ouvre.
 
 ## L’outil Ligne :
-L’outil ligne ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/line_red_add.png) permet de tracer une ligne sur la carte. 
+L’outil ligne ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/point.png) permet de tracer une ligne sur la carte. 
 
 Cliquer sur la carte une première fois sur le bouton gauche de la souris. Cela indique le point initial. Déplacer la souris et effectuer un double click à l’endroit final désiré sur la carte.
 
