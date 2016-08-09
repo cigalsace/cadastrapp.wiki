@@ -1,5 +1,5 @@
 
-Bienvenue sur le wiki de l'Add-on Cadastrapp.
+Bienvenue sur le wiki CIGAL de l'Add-on Cadastrapp.
 
 Le wiki présente le [Guide administrateur](Guide-Administrateur) (installation, configuration en particulier) 
 
