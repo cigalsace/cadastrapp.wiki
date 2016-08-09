@@ -1,7 +1,7 @@
 
 La sélection de parcelles peut s'effectuer de différentes manières:
 
-## L’outil point :
+## L’outil Point :
 A partir de la barre d’outils, l’action d’appuyer sur le bouton « **Point** » dont l’icône est ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/point.PNG), puis de cliquer sur la carte permet de sélectionner la parcelle. Celle-ci se colore en jaune. La fenêtre « **sélection de parcelle** » s’ouvre.
 
 >_Note : Il est possible ensuite de cliquer sur d’autres parcelles pour les ajouter à la liste._
