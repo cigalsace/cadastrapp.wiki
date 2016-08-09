@@ -21,6 +21,7 @@ Cliquer sur le bouton permettant de fermer la barre d'outil, ou recliquer sur l'
 * A partir du menu "**Outil**", choisissez de "**Gérer les outils**".
 * Désélectionner l'outil "**Cadastrapp**".
 * Cliquer sur le bouton "**aucun outil**".
+
 L'icône de l'outil disparaît dans la barre de menu.
 
 [Page suivante : <i>Se déplacer / Zoom</i>][goto]
