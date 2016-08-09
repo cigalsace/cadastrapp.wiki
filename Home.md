@@ -5,6 +5,6 @@ Le wiki présente le [Guide administrateur](Guide-Administrateur) (installation,
 
 ainsi que le [Guide utilisateur](Guide-Utilisateur) (description des fonctionnalités de l'add-on Cadastrapp)
 
-Test 1
+Bonne lecture
 
 
