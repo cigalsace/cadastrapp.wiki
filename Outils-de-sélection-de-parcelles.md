@@ -6,7 +6,7 @@ A partir de la barre d’outils, l’action d’appuyer sur le bouton « **Point
 
 >_Note : Il est possible ensuite de cliquer sur d’autres parcelles pour les ajouter à la liste._
 
-Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/point.PNG) pour désactiver la sélection par point pour se déplacer dans la carte.
+Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/point.PNG) pour désactiver la sélection par point et se déplacer dans la carte.
 
 ## L’outil Ligne :
 L’outil ligne ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/line_red_add.png) permet de tracer une ligne sur la carte. 
@@ -18,7 +18,7 @@ L’ensemble des parcelles traversées par la ligne sont sélectionnées et colo
 >_Note : Il est possible ensuite de cliquer sur d’autres parcelles (avec les outils point, ligne ou polygone) pour les ajouter à la liste (fenêtre résultat)._
 
 
-Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/line_red_add.png) pour désactiver la sélection par point pour se déplacer dans la carte.
+Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/line_red_add.png) pour désactiver la sélection par ligne et se déplacer dans la carte.
 
 ## L’outil Polygone :
 L’outil polygone ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) permet de tracer un polygone sur la carte. Les parcelles incluses dans ce  polygone  sont sélectionnées et colorées en jaune.
@@ -30,7 +30,7 @@ L’ensemble des parcelles traversées ou contenues par le polygone sont sélect
 
 >_Note : Il est possible ensuite de cliquer sur d’autres parcelles (avec les outils point, ligne ou polygone) pour les ajouter à la liste.(fenêtre résultat)_
 
-Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) pour désactiver la sélection par point pour se déplacer dans la carte.
+Cliquer à nouveau sur le bouton ![](https://github.com/georchestra/cadastrapp/blob/master/wiki/images/shape_square_red_add.png) pour désactiver la sélection par polygone et se déplacer dans la carte.
 
 [Page suivante : <i>Affichage des données cadastrales et/ou foncières</i>][goto]
 
